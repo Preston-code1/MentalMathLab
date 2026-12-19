@@ -1,6 +1,6 @@
 ## Mental Math Lab
 
-Mental Math Lab is an interactive website that helps users learn mental math strategies and improve their arithmetic skills. Users can explore different calculation tricks, follow step-by-step examples, and practice solving problems directly in their browser.
+Mental Math Lab is an interactive website that helps users learn mental math tricks and improve their arithmetic skills. Users can explore different calculation tricks, follow step-by-step examples, and practice solving problems directly in their browser.
 
 Heres the project:
 
